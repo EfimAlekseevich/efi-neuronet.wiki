@@ -1,0 +1,1 @@
+![Scheme of dendrite](https://res.cloudinary.com/efi-cloud/image/upload/v1573807787/Efi-neuronet/Dendrite_i7noua.png)
